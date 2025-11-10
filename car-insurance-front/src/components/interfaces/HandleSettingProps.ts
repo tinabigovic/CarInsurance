@@ -1,0 +1,4 @@
+interface HandleSettingProps {
+    sendSubscriberInfo: Function;
+  }
+  

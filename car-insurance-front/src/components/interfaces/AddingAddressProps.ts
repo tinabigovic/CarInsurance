@@ -1,0 +1,4 @@
+interface AddingAddressProps {
+    setAddressToSubscriber: Function;
+  }
+  

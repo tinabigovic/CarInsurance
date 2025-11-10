@@ -1,0 +1,4 @@
+interface AddingInsPlanProps {
+    setInsurancePlanToProposal: Function;
+  }
+  
